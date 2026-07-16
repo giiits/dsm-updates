@@ -1,7 +1,8 @@
 {
   "product": "NETBLAX.DISTRIBUTOR.STOCK.MANAGER",
-  "version": "7.0.2",
-  "package_url": "",
-  "package_sha256": "",
-  "notes": "الإصدار الحالي 7.0.2"
+  "version": "7.0.3",
+  "package_url": "https://github.com/giiits/dsm-updates/releases/download/v7.0.3/DSM_Update_7_0_3.dsmupdate",
+  "package_sha256": "b662c3567fec37de91e9ce458c36abc6b0bca033bb1866050143fab31b966e5f",
+  "notes": "تحسينات في الواجهة وإصلاحات في الأداء.",
+  "published_at": "2026-07-16T21:40:40"
 }
